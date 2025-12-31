@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F7F4EA"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/box"
+        android:layout_marginBottom="7dp"
+        android:tint="#E67E22"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="UAD Lost and Found"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#E67E22"
+        android:gravity="center"/>
+
+</LinearLayout>

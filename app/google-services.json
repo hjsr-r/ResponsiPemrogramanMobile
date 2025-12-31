@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "860810715180",
+    "firebase_url": "https://pmob-71820-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmob-71820",
+    "storage_bucket": "pmob-71820.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860810715180:android:b15981aef994b7d8fe7189",
+        "android_client_info": {
+          "package_name": "com.example.tugaspmob"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "860810715180-1b1mmnamndoan3ou53i1gf9o07qepe9d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tugaspmob",
+            "certificate_hash": "91be4aab99cb634ad2eb702510130e0fcc8d5ffc"
+          }
+        },
+        {
+          "client_id": "860810715180-oob94o2fj1tbqau58i9hnoggmp3eirm9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZNL5JxkkwxurobFWSmjOL80FlRPLt87s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "860810715180-oob94o2fj1tbqau58i9hnoggmp3eirm9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
